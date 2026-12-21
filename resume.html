@@ -16,7 +16,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" href="favicon-180.png" />
@@ -28,7 +28,7 @@
 
   <header class="resume-toolbar no-print">
     <div class="container resume-toolbar__inner">
-      <a class="brand" href="index.html" aria-label="Back to Kavya Chawande’s portfolio">
+      <a class="brand" href="index.html" aria-label="Back to Kavya Chawande's portfolio">
         <span class="brand__mark brand__mark--photo"><img src="professional%20photo.jpeg" alt="" /></span>
         <span class="brand__name">Kavya Chawande</span>
       </a>
@@ -44,7 +44,8 @@
           </svg>
         </button>
 
-        <a class="btn btn--small btn--ghost" href="index.html">Portfolio</a>
+        <a class="btn btn--small btn--ghost resume-toolbar__portfolio" href="index.html">Portfolio</a>
+        <a class="btn btn--small btn--ghost" href="Kavya-Chawande-Resume.pdf" download>Download PDF</a>
 
         <button class="btn btn--small btn--primary" type="button" data-print-resume>
           Print / Save as PDF
@@ -60,11 +61,8 @@
   <main id="resume-main">
     <article class="resume-sheet">
       <header class="resume-header">
-        <div>
-          <h1>Kavya Chawande</h1>
-          <p class="resume-header__role">Computer Science Student · Aspiring Developer</p>
-        </div>
-        <div class="resume-header__monogram" aria-hidden="true"><img src="professional%20photo.jpeg" alt="" /></div>
+        <h1>Kavya Chawande</h1>
+        <p class="resume-header__role">Computer Science Student | Aspiring Developer</p>
         <div class="resume-contact">
           <span>Bhilai, India</span>
           <a href="mailto:kavyachawande@gmail.com">kavyachawande@gmail.com</a>
@@ -74,154 +72,105 @@
       </header>
 
       <section class="resume-section">
-        <h2>Profile Summary</h2>
+        <h2>Professional Profile</h2>
         <p>
-          Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning,
-          with an interest in web development, software development, and practical project building. I learn
-          best through hands-on experimentation and enjoy turning ideas into working solutions. My goal is to
-          keep growing as a developer by building thoughtful projects, collaborating with others, and exploring
-          technologies that solve real problems.
+          Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning
+          at Shri Shankaracharya Professional University. Interested in web development, software development,
+          and building practical projects that solve real problems. Learns best through hands-on experimentation
+          and enjoys turning ideas into working solutions while collaborating with others.
         </p>
       </section>
 
       <section class="resume-section">
         <h2>Education</h2>
         <div class="resume-entry">
-          <div class="resume-entry__meta">
-            <strong>2024 — 2028</strong>
-            <span>Expected Graduation</span>
-          </div>
-          <div>
+          <div class="resume-entry__head">
             <h3>B.Tech in Computer Science Engineering</h3>
-            <p>Specialization: Artificial Intelligence &amp; Machine Learning</p>
-            <p>Shri Shankaracharya Professional University · Third Year · Based in Bhilai, India</p>
+            <span class="resume-entry__meta">2024 - 2028 (Expected)</span>
           </div>
+          <p>Specialization: Artificial Intelligence &amp; Machine Learning</p>
+          <p>Shri Shankaracharya Professional University | Bhilai, India | Third Year</p>
         </div>
       </section>
 
       <section class="resume-section">
         <h2>Technical Skills</h2>
         <div class="resume-skills">
-          <div class="resume-skill-row">
-            <strong>Programming Languages</strong>
-            <div class="resume-tags"><span>Python</span><span>Java</span><span>JavaScript</span></div>
-          </div>
-          <div class="resume-skill-row">
-            <strong>Web Technologies</strong>
-            <div class="resume-tags"><span>HTML</span><span>CSS</span><span>React</span><span>REST APIs</span></div>
-          </div>
-          <div class="resume-skill-row">
-            <strong>Tools &amp; Development</strong>
-            <div class="resume-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div>
-          </div>
-          <div class="resume-skill-row">
-            <strong>Areas of Interest</strong>
-            <div class="resume-tags"><span>Artificial Intelligence</span><span>Machine Learning</span><span>Web Development</span><span>Software Development</span></div>
-          </div>
+          <div class="resume-skill-row"><strong>Programming:</strong><span>C, C++, Python</span></div>
+          <div class="resume-skill-row"><strong>Web:</strong><span>HTML, CSS, JavaScript, React</span></div>
+          <div class="resume-skill-row"><strong>Tools:</strong><span>Git, GitHub, VS Code</span></div>
         </div>
       </section>
 
       <section class="resume-section">
-        <h2>Projects</h2>
+        <h2>Areas of Interest</h2>
+        <p>Artificial Intelligence &amp; Machine Learning | Web Development | Software Development</p>
+      </section>
+
+      <section class="resume-section">
+        <h2>Selected Projects</h2>
 
         <div class="resume-entry">
-          <div class="resume-entry__meta">
-            <strong>Full-stack App</strong>
-            <span>Web Development</span>
-          </div>
-          <div>
+          <div class="resume-entry__head">
             <h3>Bill Splitter</h3>
-            <p>A simple application that divides shared bills and calculates individual expenses among multiple people.</p>
-            <p>Technologies: React, Node.js, Express.js, MongoDB, JWT, Nodemailer, REST API, CSS.</p>
-            <p><strong>Focus:</strong> full-stack architecture, authentication, API design, and email integration.</p>
-            <div class="resume-inline-links">
-              <a href="https://github.com/kavvvyaa/BillSplit" target="_blank" rel="noreferrer">GitHub: BillSplit</a>
-            </div>
+            <span class="resume-entry__meta">Full-stack Web App</span>
+          </div>
+          <p>A web application that divides shared bills and calculates each person's share.</p>
+          <p>React, Node.js, Express.js, MongoDB, JWT, Nodemailer, REST API, CSS.</p>
+          <div class="resume-inline-links">
+            <a href="https://github.com/kavvvyaa/BillSplit" target="_blank" rel="noreferrer">GitHub: BillSplit</a>
           </div>
         </div>
 
         <div class="resume-entry">
-          <div class="resume-entry__meta">
-            <strong>CLI Tool</strong>
-            <span>Terminal App</span>
-          </div>
-          <div>
+          <div class="resume-entry__head">
             <h3>Attendance Approval Tool</h3>
-            <p>A terminal-based application for attendance approval through an interactive command-line interface.</p>
-            <p>Technologies: JavaScript, React Ink.</p>
-            <p><strong>Focus:</strong> clear eligibility rules and accessible terminal interaction.</p>
+            <span class="resume-entry__meta">CLI Tool</span>
           </div>
+          <p>An interactive terminal application for attendance approval using clear eligibility rules.</p>
+          <p>JavaScript, React Ink.</p>
         </div>
 
         <div class="resume-entry">
-          <div class="resume-entry__meta">
-            <strong>Python Tool</strong>
-            <span>Automation Logic</span>
-          </div>
-          <div>
+          <div class="resume-entry__head">
             <h3>Refund Checker</h3>
-            <p>Evaluates customer refund requests against predefined policies and determines whether each request should be approved, rejected, or referred to a manager.</p>
-            <p>Technologies: Python.</p>
-            <p><strong>Focus:</strong> policy logic and practical decision-making.</p>
-            <div class="resume-inline-links">
-              <a href="https://github.com/kavvvyaa/refund-checker" target="_blank" rel="noreferrer">GitHub: refund-checker</a>
-            </div>
+            <span class="resume-entry__meta">Python Tool</span>
+          </div>
+          <p>Evaluates refund requests against predefined policies and returns approve, reject, or review decisions.</p>
+          <p>Python.</p>
+          <div class="resume-inline-links">
+            <a href="https://github.com/kavvvyaa/refund-checker" target="_blank" rel="noreferrer">GitHub: refund-checker</a>
           </div>
         </div>
       </section>
 
       <section class="resume-section">
-        <h2>Experience &amp; Activities</h2>
+        <h2>Training &amp; Certifications</h2>
 
         <div class="resume-entry">
-          <div class="resume-entry__meta">
-            <strong>Training</strong>
-            <span>MERN Stack</span>
+          <div class="resume-entry__head">
+            <h3>MERN Stack Vocational Training</h3>
+            <span class="resume-entry__meta">Logixhunt</span>
           </div>
-          <div>
-            <h3>MERN Stack Vocational Training — Logixhunt</h3>
-            <p>Completed vocational training in MERN Stack development, with a focus on full-stack web application concepts.</p>
-          </div>
+          <p>Completed vocational training in MERN Stack development with a focus on full-stack web application concepts.</p>
         </div>
 
         <div class="resume-entry">
-          <div class="resume-entry__meta">
-            <strong>2026</strong>
-            <span>Hackathon</span>
+          <div class="resume-entry__head">
+            <h3>Prayatna 3.0 Hackathon</h3>
+            <span class="resume-entry__meta">2026</span>
           </div>
-          <div>
-            <h3>Prayatna 3.0</h3>
-            <p>Participated in a team-based hackathon and gained experience in collaborative problem-solving and technical activities.</p>
-          </div>
+          <p>Participated in a team-based hackathon, gaining experience in collaborative problem-solving and technical activities.</p>
         </div>
       </section>
 
       <section class="resume-section">
-        <h2>Certifications</h2>
-        <div class="resume-entry">
-          <div class="resume-entry__meta">
-            <strong>Certified</strong>
-            <span>Activities</span>
-          </div>
-          <div>
-            <h3>MERN Stack Vocational Training · Prayatna 3.0 Hackathon</h3>
-            <p>Certification and participation records for vocational training and hackathon involvement.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="resume-section">
-        <h2>Beyond Coding</h2>
+        <h2>Contact Information</h2>
         <p>
-          Outside academics and technology, I enjoy crocheting, creating handmade crafts, and travelling.
-          I like exploring my creative side and making things with my hands as much as I enjoy experimenting
-          with technology.
+          Email: kavyachawande@gmail.com | GitHub: github.com/kavvvyaa |
+          LinkedIn: linkedin.com/in/kavya-chawande-8b6ba1342 | Location: Bhilai, India
         </p>
       </section>
-
-      <footer class="resume-footer">
-        Designed &amp; built by Kavya Chawande.
-      </footer>
     </article>
   </main>
 </body>
